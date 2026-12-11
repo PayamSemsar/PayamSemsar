@@ -1,10 +1,7 @@
-::: {align="center"}
-```{=html}
-<!-- Replace PayamSemsar with your GitHub username. -->
-```
-`<img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:050505,50:071a0b,100:00ff66&text=PAYAM&fontColor=00ff66&fontSize=58&fontAlignY=45&animation=fadeIn&desc=BACKEND%20DEVELOPER&descAlignY=70&descSize=16" width="100%" alt="Payam — Backend Developer" />`{=html}
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:050505,50:071a0b,100:00ff66&text=PAYAM&fontColor=00ff66&fontSize=58&fontAlignY=45&animation=fadeIn&desc=BACKEND%20DEVELOPER&descAlignY=70&descSize=16" width="100%" alt="Payam — Backend Developer" />
 
-``` text
+  <pre>
 ┌──────────────────────────────────────────────────────────────┐
 │  payam@github:~$ whoami                                      │
 │  Backend developer | Builder | Problem solver                │
@@ -12,16 +9,16 @@
 │  payam@github:~$ echo "Turning ideas into reliable systems." │
 │  Turning ideas into reliable systems.                        │
 └──────────────────────────────────────────────────────────────┘
-```
+  </pre>
 
-[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00ff66)](https://github.com/PayamSemsar)
-[![Profile
-Views](https://komarev.com/ghpvc/?username=PayamSemsar&style=for-the-badge&color=00aa44&label=PROFILE+VIEWS)](https://github.com/PayamSemsar)
-:::
+  <a href="https://github.com/PayamSemsar">
+    <img src="https://komarev.com/ghpvc/?username=PayamSemsar&style=for-the-badge&color=00aa44&label=PROFILE+VIEWS" alt="Profile views" />
+  </a>
+</div>
 
 ## `> about --me`
 
-``` python
+```python
 class Payam:
     role = "Backend Developer"
     focus = ["Backend Engineering", "APIs", "Databases", "System Design"]
@@ -32,14 +29,11 @@ class Payam:
         return "Build useful software with clean, maintainable foundations."
 ```
 
-I enjoy building software, exploring how systems work behind the scenes,
-and turning ideas into practical applications. I care about readable
-code, thoughtful architecture, and learning by shipping real projects.
+I enjoy building software, exploring how systems work behind the scenes, and turning ideas into practical applications. I care about readable code, thoughtful architecture, and learning by shipping real projects.
 
--   Building **Noctra**, a manga and manhwa reading platform.
--   Working with Python and modern web technologies.
--   Interested in backend architecture, data storage, APIs, and
-    application security.
+- Building **Noctra**, a manga and manhwa reading platform.
+- Working with Python and modern web technologies.
+- Interested in backend architecture, data storage, APIs, and application security.
 
 ## `> tech --stack`
 
@@ -65,60 +59,53 @@ code, thoughtful architecture, and learning by shipping real projects.
 
 ## `> ls ./featured-projects`
 
-### `01` --- Noctra
+### `01` — Noctra
 
 **A manga, manhwa, and comics reading platform.**
 
-A Next.js application designed around a modern reading experience, with
-a backend powered by Prisma and MySQL, plus S3-compatible object
-storage.
+A Next.js application designed around a modern reading experience, with a backend powered by Prisma and MySQL, plus S3-compatible object storage.
 
--   **Stack:** Next.js, React, TypeScript, Prisma, MySQL, Docker, MinIO
--   **Focus:** Application architecture, data modeling, media storage,
-    and secure APIs
--   **Status:** In development
+- **Stack:** Next.js, React, TypeScript, Prisma, MySQL, Docker, MinIO
+- **Focus:** Application architecture, data modeling, media storage, and secure APIs
+- **Status:** In development
 
-[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-000000?style=for-the-badge&logo=github&logoColor=00ff66)](https://github.com/PayamSemsar/Noctra)
+<!-- Add your actual Noctra repository URL below when it is public. -->
+<!-- [![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-000000?style=for-the-badge&logo=github&logoColor=00ff66)](YOUR_NOCTRA_REPOSITORY_URL) -->
 
-### `02` --- Python Word Guessing Game
+### `02` — Python Word Guessing Game
 
 **A Python word-guessing game.**
 
-A collaborative Python project where I work on my own Git branch and use
-Git workflows to manage changes independently.
+A collaborative Python project where I work on my own Git branch and use Git workflows to manage changes independently.
 
--   **Stack:** Python, Git
--   **Focus:** Application logic, project structure, and version control
+- **Stack:** Python, Git
+- **Focus:** Application logic, project structure, and version control
 
 [![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-000000?style=for-the-badge&logo=github&logoColor=00ff66)](https://github.com/MehdiDamerchi/python-word-guessing-game)
 
 ## `> git --stats`
 
-::: {align="center"}
-`<img height="165" src="https://github-readme-stats.vercel.app/api?username=PayamSemsar&show_icons=true&hide_border=true&bg_color=000000&title_color=00ff66&text_color=c9d1d9&icon_color=00ff66&ring_color=00ff66" alt="GitHub statistics" />`{=html}
-`<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PayamSemsar&layout=compact&hide_border=true&bg_color=000000&title_color=00ff66&text_color=c9d1d9" alt="Most used languages" />`{=html}
-
-`<img src="https://github-readme-streak-stats.herokuapp.com/?user=PayamSemsar&hide_border=true&background=000000&ring=00ff66&fire=00ff66&currStreakLabel=00ff66&sideLabels=c9d1d9&dates=8b949e" alt="GitHub contribution streak" />`{=html}
-:::
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=PayamSemsar&show_icons=true&hide_border=true&bg_color=000000&title_color=00ff66&text_color=c9d1d9&icon_color=00ff66&ring_color=00ff66" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PayamSemsar&layout=compact&hide_border=true&bg_color=000000&title_color=00ff66&text_color=c9d1d9" alt="Most used languages" />
+  <br />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=PayamSemsar&hide_border=true&background=000000&ring=00ff66&fire=00ff66&currStreakLabel=00ff66&sideLabels=c9d1d9&dates=8b949e" alt="GitHub contribution streak" />
+</div>
 
 ## `> contact --open`
 
-Want to collaborate, discuss backend engineering, or build something
-interesting?
+Want to collaborate, discuss backend engineering, or build something interesting?
 
--   **GitHub:** [@PayamSemsar](https://github.com/PayamSemsar)
--   **Email:** `payam.semsar1385@gmail.com`
-    `<!-- Replace with a public contact email, or remove this line. -->`{=html}
+- **GitHub:** [@PayamSemsar](https://github.com/PayamSemsar)
+- **Email:** [payam.semsar1385@gmail.com](mailto:payam.semsar1385@gmail.com)
 
-::: {align="center"}
-``` text
+<div align="center">
+  <pre>
 ┌──────────────────────────────────────────────────────────────┐
 │  payam@github:~$ echo "Thanks for stopping by."              │
 │  Thanks for stopping by.                                     │
 │  payam@github:~$ _                                           │
 └──────────────────────────────────────────────────────────────┘
-```
-
-`<sub>`{=html}Built with curiosity, coffee, and a
-terminal.`</sub>`{=html}
-:::
+  </pre>
+  <sub>Built with curiosity, coffee, and a terminal.</sub>
+</div>
